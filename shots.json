@@ -1,0 +1,12 @@
+{
+ "duration_s": 64.876,
+ "flash": [184, 188],
+ "fps": 30,
+ "note": "1 hook fire wall behind town golden, 2 lumber town crowd day, 3 drought slash fires smoke, 4 cold front wind golden, 5 firestorm wall golden, 6 river refuge survivors, 7 campfire analogy golden park, 8 memorial toll golden, 9 rebuilt town Chicago headlines day, 10 callback river wreath golden",
+ "shots": [
+  {"id":1,"a":0,"b":184},{"id":2,"a":184,"b":449},{"id":3,"a":449,"b":634},
+  {"id":4,"a":634,"b":741},{"id":5,"a":741,"b":1052},{"id":6,"a":1052,"b":1228},
+  {"id":7,"a":1228,"b":1461},{"id":8,"a":1461,"b":1671},{"id":9,"a":1671,"b":1850},
+  {"id":10,"a":1850,"b":1946}
+ ]
+}

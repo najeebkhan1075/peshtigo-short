@@ -1,0 +1,147 @@
+{
+ "full_duration": 64.876042,
+ "sentence_sum_raw": 72.750623,
+ "scale": 0.8917592636973019,
+ "sentences": [
+  {
+   "sentence": "The deadliest wildfire in American history is one most people have never heard of.",
+   "start": 0.0,
+   "end": 3.82,
+   "duration": 3.82,
+   "words": 14
+  },
+  {
+   "sentence": "It happened the same night as the Great Chicago Fire.",
+   "start": 3.82,
+   "end": 6.134,
+   "duration": 2.314,
+   "words": 10
+  },
+  {
+   "sentence": "In October eighteen seventy-one, Peshtigo, Wisconsin, was a busy lumber town of about seventeen hundred people.",
+   "start": 6.134,
+   "end": 10.825,
+   "duration": 4.692,
+   "words": 16
+  },
+  {
+   "sentence": "Sawmills, wooden houses and sawdust streets sat inside a vast pine forest.",
+   "start": 10.825,
+   "end": 14.962,
+   "duration": 4.137,
+   "words": 12
+  },
+  {
+   "sentence": "That summer had been brutally dry.",
+   "start": 14.962,
+   "end": 16.88,
+   "duration": 1.917,
+   "words": 6
+  },
+  {
+   "sentence": "Small slash fires smouldered around the clearings, and smoke hung over the town for days.",
+   "start": 16.88,
+   "end": 21.122,
+   "duration": 4.243,
+   "words": 15
+  },
+  {
+   "sentence": "On the eighth of October, a cold front sent powerful winds through the trees.",
+   "start": 21.122,
+   "end": 24.704,
+   "duration": 3.582,
+   "words": 14
+  },
+  {
+   "sentence": "The little fires merged into a firestorm.",
+   "start": 24.704,
+   "end": 27.15,
+   "duration": 2.446,
+   "words": 7
+  },
+  {
+   "sentence": "A wall of flame raced through Peshtigo, jumping the river and burning both banks.",
+   "start": 27.15,
+   "end": 31.155,
+   "duration": 4.005,
+   "words": 14
+  },
+  {
+   "sentence": "Survivors remembered a tornado of fire throwing houses and rail cars into the air.",
+   "start": 31.155,
+   "end": 35.054,
+   "duration": 3.899,
+   "words": 14
+  },
+  {
+   "sentence": "Luckily, hundreds escaped by standing in the Peshtigo River until the flames passed.",
+   "start": 35.054,
+   "end": 38.715,
+   "duration": 3.661,
+   "words": 13
+  },
+  {
+   "sentence": "Unluckily, many others never reached the water.",
+   "start": 38.715,
+   "end": 40.923,
+   "duration": 2.208,
+   "words": 7
+  },
+  {
+   "sentence": "It was like a campfire built in dry leaves, then hit by a gust of wind.",
+   "start": 40.923,
+   "end": 44.717,
+   "duration": 3.793,
+   "words": 16
+  },
+  {
+   "sentence": "One spark is manageable.",
+   "start": 44.717,
+   "end": 46.343,
+   "duration": 1.627,
+   "words": 4
+  },
+  {
+   "sentence": "A thousand sparks, all at once, are not.",
+   "start": 46.343,
+   "end": 48.71,
+   "duration": 2.367,
+   "words": 8
+  },
+  {
+   "sentence": "More than a million acres burned.",
+   "start": 48.71,
+   "end": 50.416,
+   "duration": 1.706,
+   "words": 6
+  },
+  {
+   "sentence": "Estimates of the dead range from about twelve hundred to twenty-five hundred, because the town records burned too.",
+   "start": 50.416,
+   "end": 55.689,
+   "duration": 5.273,
+   "words": 18
+  },
+  {
+   "sentence": "Chicago, two hundred miles south, got the headlines.",
+   "start": 55.689,
+   "end": 57.923,
+   "duration": 2.234,
+   "words": 8
+  },
+  {
+   "sentence": "Peshtigo rebuilt, and a museum and cemetery now guard the names that remain.",
+   "start": 57.923,
+   "end": 61.664,
+   "duration": 3.741,
+   "words": 13
+  },
+  {
+   "sentence": "The river that saved so many still runs quietly through town.",
+   "start": 61.664,
+   "end": 64.876,
+   "duration": 3.212,
+   "words": 11
+  }
+ ]
+}

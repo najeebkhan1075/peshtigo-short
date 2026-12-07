@@ -1,0 +1,1132 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.159
+ },
+ {
+  "word": "deadliest",
+  "start": 0.199,
+  "end": 0.597
+ },
+ {
+  "word": "wildfire",
+  "start": 0.637,
+  "end": 0.994
+ },
+ {
+  "word": "in",
+  "start": 1.034,
+  "end": 1.154
+ },
+ {
+  "word": "American",
+  "start": 1.194,
+  "end": 1.551
+ },
+ {
+  "word": "history",
+  "start": 1.591,
+  "end": 1.91
+ },
+ {
+  "word": "is",
+  "start": 1.95,
+  "end": 2.069
+ },
+ {
+  "word": "one",
+  "start": 2.109,
+  "end": 2.268
+ },
+ {
+  "word": "most",
+  "start": 2.308,
+  "end": 2.507
+ },
+ {
+  "word": "people",
+  "start": 2.547,
+  "end": 2.825
+ },
+ {
+  "word": "have",
+  "start": 2.865,
+  "end": 3.064
+ },
+ {
+  "word": "never",
+  "start": 3.104,
+  "end": 3.342
+ },
+ {
+  "word": "heard",
+  "start": 3.382,
+  "end": 3.621
+ },
+ {
+  "word": "of.",
+  "start": 3.661,
+  "end": 3.82
+ },
+ {
+  "word": "It",
+  "start": 3.82,
+  "end": 3.928
+ },
+ {
+  "word": "happened",
+  "start": 3.968,
+  "end": 4.294
+ },
+ {
+  "word": "the",
+  "start": 4.334,
+  "end": 4.479
+ },
+ {
+  "word": "same",
+  "start": 4.519,
+  "end": 4.7
+ },
+ {
+  "word": "night",
+  "start": 4.74,
+  "end": 4.957
+ },
+ {
+  "word": "as",
+  "start": 4.997,
+  "end": 5.105
+ },
+ {
+  "word": "the",
+  "start": 5.145,
+  "end": 5.29
+ },
+ {
+  "word": "Great",
+  "start": 5.33,
+  "end": 5.547
+ },
+ {
+  "word": "Chicago",
+  "start": 5.587,
+  "end": 5.876
+ },
+ {
+  "word": "Fire.",
+  "start": 5.916,
+  "end": 6.134
+ },
+ {
+  "word": "In",
+  "start": 6.134,
+  "end": 6.243
+ },
+ {
+  "word": "October",
+  "start": 6.283,
+  "end": 6.575
+ },
+ {
+  "word": "eighteen",
+  "start": 6.615,
+  "end": 6.944
+ },
+ {
+  "word": "seventy-one,",
+  "start": 6.984,
+  "end": 7.459
+ },
+ {
+  "word": "Peshtigo,",
+  "start": 7.499,
+  "end": 7.865
+ },
+ {
+  "word": "Wisconsin,",
+  "start": 7.905,
+  "end": 8.306
+ },
+ {
+  "word": "was",
+  "start": 8.346,
+  "end": 8.493
+ },
+ {
+  "word": "a",
+  "start": 8.533,
+  "end": 8.606
+ },
+ {
+  "word": "busy",
+  "start": 8.646,
+  "end": 8.828
+ },
+ {
+  "word": "lumber",
+  "start": 8.868,
+  "end": 9.124
+ },
+ {
+  "word": "town",
+  "start": 9.164,
+  "end": 9.347
+ },
+ {
+  "word": "of",
+  "start": 9.387,
+  "end": 9.496
+ },
+ {
+  "word": "about",
+  "start": 9.536,
+  "end": 9.755
+ },
+ {
+  "word": "seventeen",
+  "start": 9.795,
+  "end": 10.161
+ },
+ {
+  "word": "hundred",
+  "start": 10.201,
+  "end": 10.493
+ },
+ {
+  "word": "people.",
+  "start": 10.533,
+  "end": 10.825
+ },
+ {
+  "word": "Sawmills,",
+  "start": 10.825,
+  "end": 11.318
+ },
+ {
+  "word": "wooden",
+  "start": 11.358,
+  "end": 11.703
+ },
+ {
+  "word": "houses",
+  "start": 11.743,
+  "end": 12.088
+ },
+ {
+  "word": "and",
+  "start": 12.128,
+  "end": 12.325
+ },
+ {
+  "word": "sawdust",
+  "start": 12.365,
+  "end": 12.76
+ },
+ {
+  "word": "streets",
+  "start": 12.8,
+  "end": 13.194
+ },
+ {
+  "word": "sat",
+  "start": 13.234,
+  "end": 13.431
+ },
+ {
+  "word": "inside",
+  "start": 13.471,
+  "end": 13.816
+ },
+ {
+  "word": "a",
+  "start": 13.856,
+  "end": 13.955
+ },
+ {
+  "word": "vast",
+  "start": 13.995,
+  "end": 14.241
+ },
+ {
+  "word": "pine",
+  "start": 14.281,
+  "end": 14.528
+ },
+ {
+  "word": "forest.",
+  "start": 14.568,
+  "end": 14.962
+ },
+ {
+  "word": "That",
+  "start": 14.962,
+  "end": 15.208
+ },
+ {
+  "word": "summer",
+  "start": 15.248,
+  "end": 15.591
+ },
+ {
+  "word": "had",
+  "start": 15.631,
+  "end": 15.827
+ },
+ {
+  "word": "been",
+  "start": 15.867,
+  "end": 16.113
+ },
+ {
+  "word": "brutally",
+  "start": 16.153,
+  "end": 16.594
+ },
+ {
+  "word": "dry.",
+  "start": 16.634,
+  "end": 16.88
+ },
+ {
+  "word": "Small",
+  "start": 16.88,
+  "end": 17.125
+ },
+ {
+  "word": "slash",
+  "start": 17.165,
+  "end": 17.411
+ },
+ {
+  "word": "fires",
+  "start": 17.451,
+  "end": 17.696
+ },
+ {
+  "word": "smouldered",
+  "start": 17.736,
+  "end": 18.186
+ },
+ {
+  "word": "around",
+  "start": 18.226,
+  "end": 18.513
+ },
+ {
+  "word": "the",
+  "start": 18.553,
+  "end": 18.716
+ },
+ {
+  "word": "clearings,",
+  "start": 18.756,
+  "end": 19.206
+ },
+ {
+  "word": "and",
+  "start": 19.246,
+  "end": 19.41
+ },
+ {
+  "word": "smoke",
+  "start": 19.45,
+  "end": 19.696
+ },
+ {
+  "word": "hung",
+  "start": 19.736,
+  "end": 19.94
+ },
+ {
+  "word": "over",
+  "start": 19.98,
+  "end": 20.185
+ },
+ {
+  "word": "the",
+  "start": 20.225,
+  "end": 20.388
+ },
+ {
+  "word": "town",
+  "start": 20.428,
+  "end": 20.633
+ },
+ {
+  "word": "for",
+  "start": 20.673,
+  "end": 20.837
+ },
+ {
+  "word": "days.",
+  "start": 20.877,
+  "end": 21.122
+ },
+ {
+  "word": "On",
+  "start": 21.122,
+  "end": 21.24
+ },
+ {
+  "word": "the",
+  "start": 21.28,
+  "end": 21.437
+ },
+ {
+  "word": "eighth",
+  "start": 21.477,
+  "end": 21.752
+ },
+ {
+  "word": "of",
+  "start": 21.792,
+  "end": 21.91
+ },
+ {
+  "word": "October,",
+  "start": 21.95,
+  "end": 22.303
+ },
+ {
+  "word": "a",
+  "start": 22.343,
+  "end": 22.421
+ },
+ {
+  "word": "cold",
+  "start": 22.461,
+  "end": 22.658
+ },
+ {
+  "word": "front",
+  "start": 22.698,
+  "end": 22.933
+ },
+ {
+  "word": "sent",
+  "start": 22.973,
+  "end": 23.169
+ },
+ {
+  "word": "powerful",
+  "start": 23.209,
+  "end": 23.563
+ },
+ {
+  "word": "winds",
+  "start": 23.603,
+  "end": 23.838
+ },
+ {
+  "word": "through",
+  "start": 23.878,
+  "end": 24.192
+ },
+ {
+  "word": "the",
+  "start": 24.232,
+  "end": 24.389
+ },
+ {
+  "word": "trees.",
+  "start": 24.429,
+  "end": 24.704
+ },
+ {
+  "word": "The",
+  "start": 24.704,
+  "end": 24.914
+ },
+ {
+  "word": "little",
+  "start": 24.954,
+  "end": 25.322
+ },
+ {
+  "word": "fires",
+  "start": 25.362,
+  "end": 25.677
+ },
+ {
+  "word": "merged",
+  "start": 25.717,
+  "end": 26.085
+ },
+ {
+  "word": "into",
+  "start": 26.125,
+  "end": 26.387
+ },
+ {
+  "word": "a",
+  "start": 26.427,
+  "end": 26.532
+ },
+ {
+  "word": "firestorm.",
+  "start": 26.572,
+  "end": 27.15
+ },
+ {
+  "word": "A",
+  "start": 27.15,
+  "end": 27.235
+ },
+ {
+  "word": "wall",
+  "start": 27.275,
+  "end": 27.488
+ },
+ {
+  "word": "of",
+  "start": 27.528,
+  "end": 27.655
+ },
+ {
+  "word": "flame",
+  "start": 27.695,
+  "end": 27.95
+ },
+ {
+  "word": "raced",
+  "start": 27.99,
+  "end": 28.245
+ },
+ {
+  "word": "through",
+  "start": 28.285,
+  "end": 28.625
+ },
+ {
+  "word": "Peshtigo,",
+  "start": 28.665,
+  "end": 29.09
+ },
+ {
+  "word": "jumping",
+  "start": 29.13,
+  "end": 29.47
+ },
+ {
+  "word": "the",
+  "start": 29.51,
+  "end": 29.68
+ },
+ {
+  "word": "river",
+  "start": 29.72,
+  "end": 29.975
+ },
+ {
+  "word": "and",
+  "start": 30.015,
+  "end": 30.185
+ },
+ {
+  "word": "burning",
+  "start": 30.225,
+  "end": 30.565
+ },
+ {
+  "word": "both",
+  "start": 30.605,
+  "end": 30.817
+ },
+ {
+  "word": "banks.",
+  "start": 30.857,
+  "end": 31.155
+ },
+ {
+  "word": "Survivors",
+  "start": 31.155,
+  "end": 31.562
+ },
+ {
+  "word": "remembered",
+  "start": 31.602,
+  "end": 32.05
+ },
+ {
+  "word": "a",
+  "start": 32.09,
+  "end": 32.171
+ },
+ {
+  "word": "tornado",
+  "start": 32.211,
+  "end": 32.537
+ },
+ {
+  "word": "of",
+  "start": 32.577,
+  "end": 32.699
+ },
+ {
+  "word": "fire",
+  "start": 32.739,
+  "end": 32.943
+ },
+ {
+  "word": "throwing",
+  "start": 32.983,
+  "end": 33.349
+ },
+ {
+  "word": "houses",
+  "start": 33.389,
+  "end": 33.674
+ },
+ {
+  "word": "and",
+  "start": 33.714,
+  "end": 33.877
+ },
+ {
+  "word": "rail",
+  "start": 33.917,
+  "end": 34.12
+ },
+ {
+  "word": "cars",
+  "start": 34.16,
+  "end": 34.364
+ },
+ {
+  "word": "into",
+  "start": 34.404,
+  "end": 34.607
+ },
+ {
+  "word": "the",
+  "start": 34.647,
+  "end": 34.81
+ },
+ {
+  "word": "air.",
+  "start": 34.85,
+  "end": 35.054
+ },
+ {
+  "word": "Luckily,",
+  "start": 35.054,
+  "end": 35.391
+ },
+ {
+  "word": "hundreds",
+  "start": 35.431,
+  "end": 35.768
+ },
+ {
+  "word": "escaped",
+  "start": 35.808,
+  "end": 36.107
+ },
+ {
+  "word": "by",
+  "start": 36.147,
+  "end": 36.259
+ },
+ {
+  "word": "standing",
+  "start": 36.299,
+  "end": 36.636
+ },
+ {
+  "word": "in",
+  "start": 36.676,
+  "end": 36.788
+ },
+ {
+  "word": "the",
+  "start": 36.828,
+  "end": 36.978
+ },
+ {
+  "word": "Peshtigo",
+  "start": 37.018,
+  "end": 37.355
+ },
+ {
+  "word": "River",
+  "start": 37.395,
+  "end": 37.619
+ },
+ {
+  "word": "until",
+  "start": 37.659,
+  "end": 37.884
+ },
+ {
+  "word": "the",
+  "start": 37.924,
+  "end": 38.074
+ },
+ {
+  "word": "flames",
+  "start": 38.114,
+  "end": 38.376
+ },
+ {
+  "word": "passed.",
+  "start": 38.416,
+  "end": 38.715
+ },
+ {
+  "word": "Unluckily,",
+  "start": 38.715,
+  "end": 39.166
+ },
+ {
+  "word": "many",
+  "start": 39.206,
+  "end": 39.411
+ },
+ {
+  "word": "others",
+  "start": 39.451,
+  "end": 39.738
+ },
+ {
+  "word": "never",
+  "start": 39.778,
+  "end": 40.024
+ },
+ {
+  "word": "reached",
+  "start": 40.064,
+  "end": 40.392
+ },
+ {
+  "word": "the",
+  "start": 40.432,
+  "end": 40.596
+ },
+ {
+  "word": "water.",
+  "start": 40.636,
+  "end": 40.923
+ },
+ {
+  "word": "It",
+  "start": 40.923,
+  "end": 41.056
+ },
+ {
+  "word": "was",
+  "start": 41.096,
+  "end": 41.274
+ },
+ {
+  "word": "like",
+  "start": 41.314,
+  "end": 41.535
+ },
+ {
+  "word": "a",
+  "start": 41.575,
+  "end": 41.664
+ },
+ {
+  "word": "campfire",
+  "start": 41.704,
+  "end": 42.103
+ },
+ {
+  "word": "built",
+  "start": 42.143,
+  "end": 42.409
+ },
+ {
+  "word": "in",
+  "start": 42.449,
+  "end": 42.582
+ },
+ {
+  "word": "dry",
+  "start": 42.622,
+  "end": 42.8
+ },
+ {
+  "word": "leaves,",
+  "start": 42.84,
+  "end": 43.195
+ },
+ {
+  "word": "then",
+  "start": 43.235,
+  "end": 43.456
+ },
+ {
+  "word": "hit",
+  "start": 43.496,
+  "end": 43.674
+ },
+ {
+  "word": "by",
+  "start": 43.714,
+  "end": 43.847
+ },
+ {
+  "word": "a",
+  "start": 43.887,
+  "end": 43.976
+ },
+ {
+  "word": "gust",
+  "start": 44.016,
+  "end": 44.237
+ },
+ {
+  "word": "of",
+  "start": 44.277,
+  "end": 44.41
+ },
+ {
+  "word": "wind.",
+  "start": 44.45,
+  "end": 44.717
+ },
+ {
+  "word": "One",
+  "start": 44.717,
+  "end": 44.958
+ },
+ {
+  "word": "spark",
+  "start": 44.998,
+  "end": 45.359
+ },
+ {
+  "word": "is",
+  "start": 45.399,
+  "end": 45.58
+ },
+ {
+  "word": "manageable.",
+  "start": 45.62,
+  "end": 46.343
+ },
+ {
+  "word": "A",
+  "start": 46.343,
+  "end": 46.445
+ },
+ {
+  "word": "thousand",
+  "start": 46.485,
+  "end": 46.943
+ },
+ {
+  "word": "sparks,",
+  "start": 46.983,
+  "end": 47.39
+ },
+ {
+  "word": "all",
+  "start": 47.43,
+  "end": 47.634
+ },
+ {
+  "word": "at",
+  "start": 47.674,
+  "end": 47.827
+ },
+ {
+  "word": "once,",
+  "start": 47.867,
+  "end": 48.172
+ },
+ {
+  "word": "are",
+  "start": 48.212,
+  "end": 48.415
+ },
+ {
+  "word": "not.",
+  "start": 48.455,
+  "end": 48.71
+ },
+ {
+  "word": "More",
+  "start": 48.71,
+  "end": 48.931
+ },
+ {
+  "word": "than",
+  "start": 48.971,
+  "end": 49.193
+ },
+ {
+  "word": "a",
+  "start": 49.233,
+  "end": 49.321
+ },
+ {
+  "word": "million",
+  "start": 49.361,
+  "end": 49.716
+ },
+ {
+  "word": "acres",
+  "start": 49.756,
+  "end": 50.022
+ },
+ {
+  "word": "burned.",
+  "start": 50.062,
+  "end": 50.416
+ },
+ {
+  "word": "Estimates",
+  "start": 50.416,
+  "end": 50.815
+ },
+ {
+  "word": "of",
+  "start": 50.855,
+  "end": 50.975
+ },
+ {
+  "word": "the",
+  "start": 51.015,
+  "end": 51.175
+ },
+ {
+  "word": "dead",
+  "start": 51.215,
+  "end": 51.415
+ },
+ {
+  "word": "range",
+  "start": 51.455,
+  "end": 51.694
+ },
+ {
+  "word": "from",
+  "start": 51.734,
+  "end": 51.934
+ },
+ {
+  "word": "about",
+  "start": 51.974,
+  "end": 52.214
+ },
+ {
+  "word": "twelve",
+  "start": 52.254,
+  "end": 52.533
+ },
+ {
+  "word": "hundred",
+  "start": 52.573,
+  "end": 52.893
+ },
+ {
+  "word": "to",
+  "start": 52.933,
+  "end": 53.052
+ },
+ {
+  "word": "twenty-five",
+  "start": 53.092,
+  "end": 53.572
+ },
+ {
+  "word": "hundred,",
+  "start": 53.612,
+  "end": 53.971
+ },
+ {
+  "word": "because",
+  "start": 54.011,
+  "end": 54.331
+ },
+ {
+  "word": "the",
+  "start": 54.371,
+  "end": 54.53
+ },
+ {
+  "word": "town",
+  "start": 54.57,
+  "end": 54.77
+ },
+ {
+  "word": "records",
+  "start": 54.81,
+  "end": 55.13
+ },
+ {
+  "word": "burned",
+  "start": 55.17,
+  "end": 55.449
+ },
+ {
+  "word": "too.",
+  "start": 55.489,
+  "end": 55.689
+ },
+ {
+  "word": "Chicago,",
+  "start": 55.689,
+  "end": 56.021
+ },
+ {
+  "word": "two",
+  "start": 56.061,
+  "end": 56.208
+ },
+ {
+  "word": "hundred",
+  "start": 56.248,
+  "end": 56.543
+ },
+ {
+  "word": "miles",
+  "start": 56.583,
+  "end": 56.805
+ },
+ {
+  "word": "south,",
+  "start": 56.845,
+  "end": 57.103
+ },
+ {
+  "word": "got",
+  "start": 57.143,
+  "end": 57.29
+ },
+ {
+  "word": "the",
+  "start": 57.33,
+  "end": 57.478
+ },
+ {
+  "word": "headlines.",
+  "start": 57.518,
+  "end": 57.923
+ },
+ {
+  "word": "Peshtigo",
+  "start": 57.923,
+  "end": 58.305
+ },
+ {
+  "word": "rebuilt,",
+  "start": 58.345,
+  "end": 58.726
+ },
+ {
+  "word": "and",
+  "start": 58.766,
+  "end": 58.935
+ },
+ {
+  "word": "a",
+  "start": 58.975,
+  "end": 59.06
+ },
+ {
+  "word": "museum",
+  "start": 59.1,
+  "end": 59.396
+ },
+ {
+  "word": "and",
+  "start": 59.436,
+  "end": 59.605
+ },
+ {
+  "word": "cemetery",
+  "start": 59.645,
+  "end": 60.027
+ },
+ {
+  "word": "now",
+  "start": 60.067,
+  "end": 60.236
+ },
+ {
+  "word": "guard",
+  "start": 60.276,
+  "end": 60.53
+ },
+ {
+  "word": "the",
+  "start": 60.57,
+  "end": 60.739
+ },
+ {
+  "word": "names",
+  "start": 60.779,
+  "end": 61.033
+ },
+ {
+  "word": "that",
+  "start": 61.073,
+  "end": 61.285
+ },
+ {
+  "word": "remain.",
+  "start": 61.325,
+  "end": 61.664
+ },
+ {
+  "word": "The",
+  "start": 61.664,
+  "end": 61.845
+ },
+ {
+  "word": "river",
+  "start": 61.885,
+  "end": 62.158
+ },
+ {
+  "word": "that",
+  "start": 62.198,
+  "end": 62.424
+ },
+ {
+  "word": "saved",
+  "start": 62.464,
+  "end": 62.736
+ },
+ {
+  "word": "so",
+  "start": 62.776,
+  "end": 62.913
+ },
+ {
+  "word": "many",
+  "start": 62.953,
+  "end": 63.179
+ },
+ {
+  "word": "still",
+  "start": 63.219,
+  "end": 63.491
+ },
+ {
+  "word": "runs",
+  "start": 63.531,
+  "end": 63.758
+ },
+ {
+  "word": "quietly",
+  "start": 63.798,
+  "end": 64.161
+ },
+ {
+  "word": "through",
+  "start": 64.201,
+  "end": 64.564
+ },
+ {
+  "word": "town.",
+  "start": 64.604,
+  "end": 64.876
+ }
+]

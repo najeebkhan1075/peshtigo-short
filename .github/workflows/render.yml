@@ -46,7 +46,7 @@ jobs:
         working-directory: remotion
       - name: Render frames ${{ matrix.range.range }}
         working-directory: remotion
-        run: npx remotion render src/index.ts Short out/chunk-${{ matrix.range.range }}.mp4 --frames=${{ matrix.range.range }} --codec=h264 --crf=16 --concurrency=4
+        run: npx remotion render src/index.ts PeshtigoShort out/chunk-${{ matrix.range.range }}.mp4 --frames=${{ matrix.range.range }} --codec=h264 --crf=16 --concurrency=4
       - uses: actions/upload-artifact@v4
         with:
           name: chunk-${{ matrix.range.range }}

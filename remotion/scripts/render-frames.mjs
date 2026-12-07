@@ -13,7 +13,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { renderFrames, selectComposition } from "@remotion/renderer";
 
-const [framesDir, range, compId = "MontgomeryShort"] = process.argv.slice(2);
+const [framesDir, range, compId = "PeshtigoShort"] = process.argv.slice(2);
 if (!framesDir || !range) throw new Error("usage: render-frames.mjs <framesDir> <a-b> [compId]");
 const serveUrl = process.env.SERVE_URL;
 if (!serveUrl) throw new Error("SERVE_URL env required");
